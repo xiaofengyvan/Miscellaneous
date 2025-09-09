@@ -1,0 +1,2 @@
+# Miscellaneous
+There is no royal road to learning！！！
